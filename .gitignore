@@ -1,0 +1,7 @@
+dataset/
+runs/
+roc_export/
+__pycache__/
+*.pyc
+logs/
+slurm-*.out
